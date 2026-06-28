@@ -500,7 +500,7 @@ Will the chat be global?
 			{
 				while (true)
 				{
-					byte[] buffer = new byte[4096*2];
+					byte[] buffer = new byte[4096*8];
 					int bytesRead = await tcpClient.GetStream().ReadAsync(buffer, 0, buffer.Length, ct);
 					if (bytesRead == 0)
 					{
